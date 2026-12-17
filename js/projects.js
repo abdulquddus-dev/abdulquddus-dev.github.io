@@ -386,8 +386,8 @@ findMyPhoneUrl + "16.jpg"
     icon: "wallet",
     appIcon: dyooniUrl + "icon-dyooni.png",
     screenshots: [
-      dyooniUrl + "1.webp",
-      dyooniUrl + "2.webp",
+      dyooniUrl + "1.png",
+      dyooniUrl + "2.png",
       dyooniUrl + "3.webp",
       dyooniUrl + "4.webp",
       dyooniUrl + "5.webp",
